@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine?</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Floating hearts background -->
+    <div id="hearts-container"></div>
+
+    <!-- Main card -->
+    <div class="valentine-card">
+        <!-- The Big Question -->
+        <h1>
+            <span class="heart-icon">💖</span>
+            Will you be my Valentine?
+            <span class="heart-icon">💖</span>
+        </h1>
+
+        <!-- Answer Buttons -->
+        <div class="buttons">
+            <button id="btnYes" class="answer-btn">YES! 💘</button>
+            <button id="btnNo" class="answer-btn">NO</button>
+        </div>
+
+        <!-- CELEBRATION HEADER (appears after YES) -->
+        <div class="celebration-header" id="celebrationHeader">
+            <span class="header-hearts">🎉</span> YAY! SHE SAID YES! <span class="header-hearts">🎉</span>
+        </div>
+
+        <!-- Victory Message -->
+        <p id="successMessage">
+            You've made me the happiest! 🥰<br>
+            Let's celebrate forever!
+        </p>
+
+        <!-- Reset Button -->
+        <button id="resetButton">
+            🔄 Try Again?
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
